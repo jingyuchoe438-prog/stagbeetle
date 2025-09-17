@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    "# #",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "stagbeetle:stag_beetle_fragment"
+    }
+  },
+  "result": {
+    "item": "stagbeetle:stag_beetle_boots"
+  }
+}
